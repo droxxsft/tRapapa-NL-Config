@@ -14,7 +14,7 @@ tRapapa is a Legit configuration for Neverlose CS2. A clean and natural gameplay
 
 1. Download this repository as a ZIP file.
 2. Extract the ZIP file.
-3. Find the `tRapapa.one` file.
+3. Find the `tRapapa by droxx.one` file.
 4. Move it to:
 
    `C:\neverwin\configs`
