@@ -20,7 +20,7 @@ tRapapa is a Legit configuration for Neverlose CS2. A clean and natural gameplay
    `C:\neverwin\configs`
 
 5. Open CS2 and Neverlose.
-6. Select `tRapapa` from your configs and load it.
+6. Select `tRapapa by droxx` from your configs and load it.
 
 ## Repository Structure
 
@@ -29,7 +29,7 @@ tRapapa-NL-Config/
 ├── screenshots/
 │   ├── screenshot1.png
 │   └── screenshot2.png
-├── tRapapa.one
+├── tRapapa by droxx.one
 └── README.md
 ```
 
