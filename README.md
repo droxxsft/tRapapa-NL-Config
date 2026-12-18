@@ -2,7 +2,7 @@
 
 # tRapapa
 
-tRapapa is a Legit configuration for Neverlose CS2. A clean and natural gameplay setup with a purple/pink visual aesthetic.
+tRapapa is a Semi - Rage configuration for Neverlose CS2. A clean and natural gameplay setup with a purple/pink visual aesthetic.
 
 ## Screenshots
 
